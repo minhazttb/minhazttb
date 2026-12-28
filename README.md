@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Md. Minhazul Islam. Network Engineer / Infrastructure Architect / Automation Specialist.">
+  <img src="assets/hero.svg" width="100%" alt="Md. Minhazul Islam. IT In-charge / Network Engineer / Infrastructure & Security / Systems & Operations.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Assistant Network Engineer @ Amber IT Limited ISP &amp; IPTSP Infrastructure Specialist - 300+ POPs CCNA Certified - Network Automation Engineer Designing resilient nationwide telecom networks. Network Engineer and Infrastructure Architect at Amber IT Limited, working across 300+ POPs on ISP and IPTSP infrastructure. CCNA certified, building Python automation (Netmiko, Paramiko) for routing, switching, VLANs, and RF link optimization. Based in Dhaka, Bangladesh.">
+  <img src="assets/about.svg" width="100%" alt="Head of IT @ STENCIL Bangladesh Ltd. &amp; IPTSP Infrastructure Specialist - 300+ POPs CCNA Certified - Network Automation Engineer Designing resilient nationwide telecom networks. Network Engineer and Infrastructure Architect at Amber IT Limited, working across 300+ POPs on ISP and IPTSP infrastructure. CCNA certified, building Python automation (Netmiko, Paramiko) for routing, switching, VLANs, and RF link optimization. Based in Dhaka, Bangladesh.">
 </p>
 
 <p align="center">
